@@ -12,11 +12,11 @@ The .NET Bot is owned and operated by ENTech Solutions, Inc. These Terms of Serv
 ## Restrictions
 
 You may not:
-1. Work around any technical limitations of the bot;
-2. Modify, reverse engineer or otherwise alter the bot (except to the extent this is authorized by applicable law notwithstanding this limitation);
-3. Use the bot in any way prohibited by law, regulation, governmental order or decree;
-4. Use the bot to: defame, abuse, harass, stalk, threaten, or otherwise violate the legal rights (such as rights of privacy and publicity) of others;
-5. Gain (or attempt to gain) unauthorized access to any service, data, account or network by any means.
+1 Work around any technical limitations of the bot;
+2 Modify, reverse engineer or otherwise alter the bot (except to the extent this is authorized by applicable law notwithstanding this limitation);
+3 Use the bot in any way prohibited by law, regulation, governmental order or decree;
+4 Use the bot to: defame, abuse, harass, stalk, threaten, or otherwise violate the legal rights (such as rights of privacy and publicity) of others;
+5 Gain (or attempt to gain) unauthorized access to any service, data, account or network by any means.
 
 ## Changes
 
