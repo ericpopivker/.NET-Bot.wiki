@@ -6,7 +6,7 @@ The .NET Bot is owned and operated by ENTech Solutions, Inc. These Terms of Serv
 
 ## Your Responsibilities
 
-.NET Bot is fun tool to test your coding skills and play around with .NET Code. You can use the bot to run any code.
+.NET Bot is fun tool to test your coding skills and play around with .NET Code. You can use the bot to run the code in chat and share it with your friends/colleagues.
 
 
 ## Restrictions
