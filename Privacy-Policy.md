@@ -1,6 +1,4 @@
-Your privacy is important to us. This privacy statement explains what personal data we collect from you and how we use it. We encourage you to read the summaries below and to click on "Learn More" if you'd like more information on a particular topic.
-
-The product-specific details sections provide additional information relevant to particular Microsoft products. This statement applies to the Microsoft products listed below, as well as other Microsoft products that display this statement. References to Microsoft products in this statement include Microsoft services, websites, apps, software and devices.
+Your privacy is important to us. This privacy statement explains what personal data we collect from you and how we use it. 
 
 # Personal Data We Collect
 
